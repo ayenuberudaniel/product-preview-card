@@ -30,12 +30,9 @@ body {
   background: var(--white);
   border-radius: 10px;
   width: 100%;
-  max-width: 21.4375rem;
+  max-width: 37.5rem;
+  margin: 1rem;
   overflow: hidden;
-}
-
-.content {
-  padding: 1.5rem;
 }
 
 .card picture {
@@ -45,6 +42,10 @@ body {
 .card picture img {
   display: block;
   width: 100%;
+}
+
+.content {
+  padding: 1.5rem;
 }
 
 .category {
@@ -128,7 +129,7 @@ button:focus-visible {
   .card {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    max-width: 37.5rem;
+    min-height: 28.125rem;
   }
 
   .card picture {
