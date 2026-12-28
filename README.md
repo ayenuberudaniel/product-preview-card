@@ -15,7 +15,7 @@ My solution to the Frontend Mentor Product Preview Card Component challenge.
 ## Links
 
 - Solution: [https://github.com/ayenuberudaniel/product-preview-card.git]
-- Live Site: [Vercel Live Site URL]
+- Live Site: [https://ayenuberu-product-preview-card.vercel.app/]
 
 ## Built with
 
